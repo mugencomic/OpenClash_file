@@ -31,6 +31,9 @@ DOMAIN,bam.nr-data.net
 DOMAIN,static-b.aa-cdn.net
 DOMAIN,static-s.aa-cdn.net
 
+#rom资源站
+DOMAIN,sto.romsfast.com
+
 #签发证书
 DOMAIN-SUFFIX,zerossl.com
 DOMAIN,acme.zerossl.com
